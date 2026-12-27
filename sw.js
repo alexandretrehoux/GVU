@@ -2,7 +2,7 @@
  * Démarrage immédiat depuis le cache, mise à jour en arrière-plan quand le réseau est disponible :
  * une nouvelle version publiée est prise en compte au lancement suivant.
  * Pour forcer le renouvellement complet (icônes comprises), changer CACHE. */
-const CACHE = 'gvu-v1';
+const CACHE = 'gvu-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'];
 

@@ -34,4 +34,4 @@ Sur Android, la même adresse ouverte dans Chrome propose aussi « Installer l'a
 
 1. Remplacer `index.html` dans le dépôt.
 2. Les élèves reçoivent la nouvelle version au **deuxième lancement** effectué avec une connexion (le premier télécharge la mise à jour en arrière-plan).
-3. Pour forcer un renouvellement complet (par exemple après un changement d'icônes), modifier aussi la ligne `const CACHE = 'gvu-v1';` de `sw.js` (`gvu-v2`, `gvu-v3`…).
+3. Pour forcer un renouvellement complet (par exemple après un changement d'icônes), modifier aussi la ligne `const CACHE = 'gvu-v2';` de `sw.js` (`gvu-v3`, `gvu-v4`…).
